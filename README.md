@@ -37,10 +37,6 @@ The dashboard helps understand campaign effectiveness, advertising costs, revenu
 - Advertising costs showed a decreasing trend from 2023 to 2026.
 - The dashboard provides campaign-level performance comparisons.
 
-## 📷 Dashboard Preview
-
-![Digital Marketing Dashboard](dashboard.png)
-
 ## 👨‍💻 Author
 **Krish Patel**
 
